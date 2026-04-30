@@ -174,7 +174,7 @@ export default function PostPage({ params }: Props) {
               Vai se hospedar?
             </p>
             <h3 className="mt-3 font-display text-xl">
-              Reserve sua estadia na Pousada Mar &amp; Sol
+              Reserve sua estadia na Pousada Praia do Forte
             </h3>
             <p className="mt-2 text-sm text-white/85">
               {siteConfig.address.neighborhood}, a 200m da Praia do Forte.

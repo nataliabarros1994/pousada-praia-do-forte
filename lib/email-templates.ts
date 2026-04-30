@@ -334,7 +334,7 @@ export function buildReminderEmail(reserva: EmailReserva): {
 
 export function buildPostStayEmail(
   reserva: EmailReserva,
-  reviewUrl = "https://g.page/r/pousada-mar-e-sol/review"
+  reviewUrl = "https://g.page/r/pousada-praia-do-forte/review"
 ): { subject: string; html: string; text: string } {
   const content = `
     <tr>

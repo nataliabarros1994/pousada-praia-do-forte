@@ -6,7 +6,7 @@ import { quartos } from "@/lib/quartos";
 export const metadata: Metadata = {
   title: "Quartos e Suítes",
   description:
-    "Conheça as 6 acomodações da Pousada Mar & Sol em Cabo Frio: Standard, Standard Twin, Luxo, Luxo Vista Mar, Suíte Família e Suíte Master.",
+    "Conheça as 6 acomodações da Pousada Praia do Forte em Cabo Frio: Standard, Standard Twin, Luxo, Luxo Vista Mar, Suíte Família e Suíte Master.",
 };
 
 export default function QuartosPage() {

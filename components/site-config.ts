@@ -15,10 +15,10 @@ export const siteConfig = {
     coords: { lat: -22.8794, lng: -42.0189 },
   },
   contact: {
-    phone: "(22) 3333-4444",
-    phoneRaw: "552233334444",
-    whatsapp: "(22) 99999-8888",
-    whatsappRaw: "5522999998888",
+    phone: "(22) 0000-0000",
+    phoneRaw: "552200000000",
+    whatsapp: "(22) 00000-0000",
+    whatsappRaw: "5522000000000",
     whatsappMessage:
       "Olá! Gostaria de informações sobre a Pousada Praia do Forte",
     email: "contato@pousadapraiadofortecf.com.br",

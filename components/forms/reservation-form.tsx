@@ -417,7 +417,7 @@ export function ReservationForm() {
               </Label>
               <Input
                 id="telefone"
-                placeholder="(22) 99999-9999"
+                placeholder="(22) 00000-0000"
                 {...register("telefone")}
               />
               {errors.telefone && (

@@ -26,7 +26,7 @@ import {
 export const metadata: Metadata = {
   title: "Contato",
   description:
-    "Fale com a Pousada Mar & Sol em Cabo Frio. Endereço, telefone, WhatsApp, e-mail, mapa, como chegar e perguntas frequentes.",
+    "Fale com a Pousada Praia do Forte em Cabo Frio. Endereço, telefone, WhatsApp, e-mail, mapa, como chegar e perguntas frequentes.",
 };
 
 const transports = [
@@ -88,7 +88,7 @@ export default function ContatoPage() {
     <>
       <PageHeader
         eyebrow="Contato"
-        title="Fale com a Mar & Sol"
+        title="Fale com a Praia do Forte"
         description="Estamos disponíveis todos os dias para ajudar você a planejar sua estadia em Cabo Frio. Escolha o canal que preferir."
         image="/images/cafe-manha.jpg"
       />
@@ -191,7 +191,7 @@ export default function ContatoPage() {
         <div className="container-tight">
           <SectionHeading
             eyebrow="Localização"
-            title="Como chegar até a Pousada Mar & Sol"
+            title="Como chegar até a Pousada Praia do Forte"
             description="A 200m da Praia do Forte, em Cabo Frio. Veja o mapa e as melhores rotas para chegar até nós."
           />
           <div className="mt-12 grid gap-6 lg:grid-cols-[1.4fr_1fr]">

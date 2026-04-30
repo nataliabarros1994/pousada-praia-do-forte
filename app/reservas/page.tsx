@@ -6,7 +6,7 @@ import { ReservationForm } from "@/components/forms/reservation-form";
 export const metadata: Metadata = {
   title: "Reservas",
   description:
-    "Reserve direto com a Pousada Mar & Sol em Cabo Frio. Garanta a melhor tarifa, com café da manhã artesanal incluso.",
+    "Reserve direto com a Pousada Praia do Forte em Cabo Frio. Garanta a melhor tarifa, com café da manhã artesanal incluso.",
 };
 
 function FormSkeleton() {
