@@ -1,0 +1,43 @@
+/*
+ * ===========================================
+ * PASTA DE IMAGENS - POUSADA MARÉ SERENA
+ * ===========================================
+ *
+ * Adicione aqui as imagens do site:
+ *
+ * RECOMENDAÇÕES:
+ * - hero-bg.jpg        (1920x1080) - Imagem de fundo do hero
+ * - logo.png           (200x60)   - Logo da pousada
+ * - favicon.ico        (32x32)    - Ícone do site
+ *
+ * QUARTOS:
+ * - quarto-standard.jpg    (800x600)
+ * - suite-superior.jpg     (800x600)
+ * - suite-familia.jpg      (800x600)
+ * - suite-premium.jpg      (800x600)
+ *
+ * SOBRE:
+ * - fachada.jpg            (800x600)
+ * - area-convivencia.jpg   (800x600)
+ * - cafe-manha.jpg         (800x600)
+ *
+ * EQUIPE:
+ * - dona-maria.jpg     (400x400)
+ * - carlos-silva.jpg   (400x400)
+ * - julia-lima.jpg     (400x400)
+ *
+ * GALERIA:
+ * - galeria-01.jpg a galeria-10.jpg (800x600)
+ *
+ * FORMATOS RECOMENDADOS:
+ * - WebP para melhor compressão (com fallback JPG)
+ * - JPG para fotos
+ * - PNG para imagens com transparência
+ * - SVG para ícones e logos
+ *
+ * OTIMIZAÇÃO:
+ * - Comprima as imagens antes de usar
+ * - Use ferramentas como TinyPNG ou Squoosh
+ * - Considere múltiplas resoluções para responsividade
+ *
+ */
